@@ -1,7 +1,7 @@
 {
   "x86_64-linux": {
-    "sha512": "5e2585499351eaf025add077823e3a842833c57922274a7605aca93f56a4af7584133626b869ffe6e10db81e2b82004b9d122b229d9fd53ce1b37be894c51905",
-    "url": "https://proton.me/download/mail/linux/1.16.1/ProtonMail-desktop-beta.deb",
-    "version": "1.16.1"
+    "sha512": "6cd263aca9985fb8dddc8118bcf948f3ac798a72d8035aa0ebce627c41ab91c361f1a053c849a49cdf2a512bd7356bc7ce5529453800028ad785ba69a170f09d",
+    "url": "https://proton.me/download/mail/linux/1.17.0/ProtonMail-desktop-beta.deb",
+    "version": "1.17.0"
   }
 }
